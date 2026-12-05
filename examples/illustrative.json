@@ -1,0 +1,67 @@
+{
+  "address": "DEMO",
+  "start": 1795737600,
+  "end": 1796342400,
+  "opening_lamports": 10000000000,
+  "closing_lamports": 8999990000,
+  "source_label": "Illustrative fixture \u00b7 not on-chain",
+  "price_source": "Illustrative prices \u00b7 not CoinGecko market prices",
+  "data_kind": "synthetic",
+  "events": [
+    {
+      "ts": 1795910400,
+      "signature": "illustration-01",
+      "delta_lamports": 2000000000,
+      "fee_lamports": 0,
+      "status": "success"
+    },
+    {
+      "ts": 1796083200,
+      "signature": "illustration-02",
+      "delta_lamports": -3000005000,
+      "fee_lamports": 5000,
+      "status": "success"
+    },
+    {
+      "ts": 1796256000,
+      "signature": "illustration-03",
+      "delta_lamports": -5000,
+      "fee_lamports": 5000,
+      "status": "failed"
+    }
+  ],
+  "prices": [
+    [
+      1795737600,
+      100
+    ],
+    [
+      1795824000,
+      102
+    ],
+    [
+      1795910400,
+      101
+    ],
+    [
+      1795996800,
+      106
+    ],
+    [
+      1796083200,
+      111
+    ],
+    [
+      1796169600,
+      118
+    ],
+    [
+      1796256000,
+      121
+    ],
+    [
+      1796342400,
+      129
+    ]
+  ]
+}
